@@ -1,0 +1,65 @@
+<div class="container my-5">
+    <h2 class="text-center mb-4">Какво казват нашите посетители</h2>
+
+    <!-- Carousel с тъмни стрелки и индикатори -->
+    <div id="reviewsCarousel" class="carousel carousel-dark slide" data-bs-ride="carousel">
+        
+        <!-- Индикатори (точките отдолу) -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#reviewsCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Отзив 1"></button>
+            <button type="button" data-bs-target="#reviewsCarousel" data-bs-slide-to="1" aria-label="Отзив 2"></button>
+            <button type="button" data-bs-target="#reviewsCarousel" data-bs-slide-to="2" aria-label="Отзив 3"></button>
+        </div>
+
+        <!-- Слайдове с отзиви -->
+        <div class="carousel-inner py-5 bg-light rounded shadow-sm">
+            
+            <!-- Отзив 1 (active е задължителен за първия слайд) -->
+            <div class="carousel-item active text-center px-5">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <p class="fs-5 fst-italic mb-3">„Невероятна атмосфера и изключително вдъхновяващи картини! Определено ще посетя галерията отново.“</p>
+                        <h5 class="fw-bold mb-0">Мария Иванова</h5>
+                        <small class="text-muted">Посетител</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Отзив 2 -->
+            <div class="carousel-item text-center px-5">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <p class="fs-5 fst-italic mb-3">„Закупих картина за дома си и съм възхитен от вниманието към детайла и професионалното отношение.“</p>
+                        <h5 class="fw-bold mb-0">Георги Петров</h5>
+                        <small class="text-muted">Колекционер</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Отзив 3 -->
+            <div class="carousel-item text-center px-5">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <p class="fs-5 fst-italic mb-3">„Прекрасно място за ценителите на изкуството. Всяка творба носи различно усещане.“</p>
+                        <h5 class="fw-bold mb-0">Елена Димитрова</h5>
+                        <small class="text-muted">Художник</small>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Стрелка Наляво -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Предишен</span>
+        </button>
+
+        <!-- Стрелка Надясно -->
+        <button class="carousel-control-next" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Следващ</span>
+        </button>
+
+    </div>
+</div>
